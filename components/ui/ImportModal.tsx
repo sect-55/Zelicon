@@ -24,7 +24,7 @@ export default function ImportModal() {
 
   const installCmd = 'npm install zelicon three';
   const useCode = `import { Icon3D } from 'zelicon'\n\n<Icon3D name="${icon.id}" size={80} />`;
-  const tweet = `Just added the ${icon.name} 3D icon to my project.\n\n@Zelicon is a free 3D icon library — every brand logo, extruded and alive.\n\nzelicon.com #design #devtools`;
+  const tweet = `Just added the ${icon.name} 3D icon to my project.\n\n@sect_55 has a free 3D icon library - every brand logo, extruded and alive.\n\nhttps://zelicon.vercel.app/ #design #devtools`;
 
   const glass: React.CSSProperties = {
     background: 'rgba(255,255,255,0.04)',
