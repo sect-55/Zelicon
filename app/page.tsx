@@ -84,7 +84,7 @@ function InstallSection() {
 
 /* ── Share section ───────────────────────────────────────────────── */
 function ShareSection() {
-  const tweet = `Just found Zelicon — the most beautiful 3D icon library I've ever seen.\n\nEvery brand logo. Carved in 3D. Pixel-perfect.\n\nzelicon.com #design #icons #devtools @Zelicon`;
+  const tweet = `Just found Zelicon — the most beautiful 3D icon library I've ever seen.\n\nEvery brand logo. Carved in 3D. Pixel-perfect.\n\nhttps://zelicon.vercel.app/ #design #icons #devtools @sect_55`;
   return (
     <section style={{ padding: '96px 48px', background: 'var(--bg)', borderTop: '1px solid var(--border)' }}>
       <div style={{ maxWidth: 520, margin: '0 auto', textAlign: 'center' }}>
