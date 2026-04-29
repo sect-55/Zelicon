@@ -1,0 +1,12 @@
+{
+  "name": "zelicon",
+  "version": "1.0.0",
+  "description": "3D icon library CLI — add Zelicon icons to any React/Next.js project",
+  "bin": {
+    "zelicon": "./bin/zelicon.js"
+  },
+  "main": "./bin/zelicon.js",
+  "keywords": ["icons", "3d", "react", "nextjs", "zelicon"],
+  "license": "MIT",
+  "engines": { "node": ">=16" }
+}

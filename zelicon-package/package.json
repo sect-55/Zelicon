@@ -1,0 +1,23 @@
+{
+  "name": "zelicon",
+  "version": "1.0.0",
+  "description": "3D icon library for React — zelicon.com",
+  "main": "./dist/index.js",
+  "module": "./dist/index.js",
+  "exports": {
+    ".": "./dist/index.js",
+    "./Icon3D": "./dist/Icon3D.js"
+  },
+  "files": ["dist", "README.md"],
+  "keywords": ["icons", "3d", "react", "nextjs", "zelicon", "three.js"],
+  "peerDependencies": {
+    "react": ">=17",
+    "three": ">=0.150.0"
+  },
+  "peerDependenciesMeta": {
+    "three": { "optional": false }
+  },
+  "license": "MIT",
+  "repository": { "type": "git", "url": "https://github.com/yourusername/zelicon" },
+  "homepage": "https://zelicon.com"
+}
